@@ -1,0 +1,14 @@
+[project]
+name = "stripe-seed-sandbox"
+version = "0.1.0"
+description = "Seed a Stripe TEST account with a full mock company for development and testing."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "stripe==15.2.1",
+    "python-dotenv==1.2.1",
+]
+
+# This is a script-based application, not an installable package.
+[tool.uv]
+package = false
